@@ -58,7 +58,9 @@
     "typecheck": "tsc --noEmit",
     "check:package": "publint && attw --pack .",
     "size": "size-limit",
-    "prepublishOnly": "npm run build && npm test"
+    "prepublishOnly": "npm run build && npm test",
+    "changeset": "changeset",
+    "release": "changeset publish"
   },
   "size-limit": [
     {
@@ -69,6 +71,7 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.6",
     "@biomejs/biome": "^2.6.11",
+    "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.2.0",
     "@size-limit/preset-small-lib": "^14.3.0",
     "@types/node": "^26.6.12",
