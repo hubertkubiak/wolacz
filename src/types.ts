@@ -27,3 +27,16 @@ export interface VocativeResult {
   /** Other correct forms, if any (e.g. `'Olu'` → `['Olo']`). */
   alternatives?: string[];
 }
+
+/** Greeting style used by {@link greet}. */
+export type GreetingStyle = 'informal' | 'friendly' | 'formal';
+
+/** Options accepted by {@link greet}. */
+export interface GreetOptions extends VocativeOptions {
+  /**
+   * - `'informal'` (default) → `'Cześć, Hubercie!'`
+   * - `'friendly'` → `'Drogi Hubercie'` / `'Droga Anno'`
+   * - `'formal'` → `'Szanowny Panie Hubercie'` / `'Szanowna Pani Anno'`
+   */
+  style?: GreetingStyle;
+}
