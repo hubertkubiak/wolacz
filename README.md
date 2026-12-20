@@ -30,6 +30,8 @@
 - 🧠 **Handles irregular names** — _Paweł → Pawle_, _Maciek → Maćku_, _Aleksander → Aleksandrze_, double names, diminutives.
 - 🔒 **Zero dependencies** — fully typed, pure functions, with provenance-signed releases.
 
+<p align="center"><a href="https://hubertkubiak.github.io/wolacz/"><b>▶️ Try it live in the playground</b></a></p>
+
 ## 🚀 Quick start
 
 ```sh
