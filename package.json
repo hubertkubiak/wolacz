@@ -10,7 +10,12 @@
     "names",
     "grammar",
     "i18n",
-    "typescript"
+    "typescript",
+    "polish-language",
+    "first-names",
+    "imiona",
+    "greeting",
+    "vocative-case"
   ],
   "license": "MIT",
   "author": "Hubert Kubiak-Zwoliński",
