@@ -1,2 +1,3 @@
-/** Placeholder — the real API lands in phase 2. */
-export const VERSION_PLACEHOLDER = true;
+export { detectGender } from './gender';
+export type { Gender, VocativeOptions, VocativeResult, VocativeSource } from './types';
+export { vocative, vocativeDetailed } from './vocative';
