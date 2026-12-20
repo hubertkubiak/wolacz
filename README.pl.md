@@ -163,6 +163,8 @@ welcomeEmail('Małgorzata'); // 'Droga Małgorzato,\n\ndziękujemy, że jesteś 
 <details>
 <summary><b>Pipe w Angularze</b></summary>
 
+> 💡 Gotowe standalone'owe pipe'y: **[ngx-wolacz](https://github.com/hubertkubiak/ngx-wolacz)** — `npm install ngx-wolacz`, potem `{{ name | vocative }}` i `{{ name | greet: 'formal' }}`. Albo napisz własny w kilku linijkach:
+
 ```ts
 import { Pipe, type PipeTransform } from '@angular/core';
 import { vocative } from 'wolacz';
