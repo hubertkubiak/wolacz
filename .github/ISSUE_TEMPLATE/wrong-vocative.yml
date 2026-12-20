@@ -1,0 +1,45 @@
+name: Wrong vocative form
+description: A name gets the wrong vocative form (zła forma wołacza)
+title: "Wrong vocative: "
+labels: [wrong-form]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make `wolacz` more accurate! 🙏
+        Dziękuję za pomoc — wystarczy imię, otrzymana forma i oczekiwana forma.
+  - type: input
+    id: name
+    attributes:
+      label: Name (imię)
+      placeholder: Maciek
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: What wolacz returns (otrzymana forma)
+      placeholder: Maciku
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Expected vocative (oczekiwana forma)
+      placeholder: Maćku
+    validations:
+      required: true
+  - type: dropdown
+    id: gender
+    attributes:
+      label: Gender (rodzaj)
+      options:
+        - male
+        - female
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A dictionary, PWN language advice, or other reference that confirms the form.
