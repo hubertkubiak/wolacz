@@ -29,6 +29,7 @@ jobs:
       - run: npm run build
       - run: npm run check:package
       - run: npm run size
+      - run: npm run playground:build
       - name: Pack tarball
         run: npm pack
       - uses: actions/upload-artifact@v7
