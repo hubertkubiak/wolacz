@@ -129,6 +129,16 @@ describe('invalid input', () => {
     expect(() => detectGender(input)).toThrow('must not be empty');
   });
 
+  test.each(['123', '- -', '!?'])('throws TypeError for %j (no letters)', (input) => {
+    expect(() => vocative(input)).toThrow(/does not look like a name/);
+  });
+
+  test('throws TypeError for an invalid gender option', () => {
+    expect(() => vocative('Jan', { gender: 'other' as 'male' })).toThrow(
+      /gender must be 'male' or 'female', got "other"/,
+    );
+  });
+
   test('throws TypeError for non-string input', () => {
     expect(() => vocative(42 as unknown as string)).toThrow(
       /expected a name as a string, got number/,
