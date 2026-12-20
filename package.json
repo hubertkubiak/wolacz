@@ -1,6 +1,6 @@
 {
   "name": "wolacz",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Polish first names in the vocative case (wołacz). Tiny, zero-dependency, TypeScript.",
   "keywords": [
     "polish",

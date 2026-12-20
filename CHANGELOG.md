@@ -1,5 +1,11 @@
 # wolacz
 
+## 0.1.2
+
+### Patch Changes
+
+- [#15](https://github.com/hubertkubiak/wolacz/pull/15) [`c9116e2`](https://github.com/hubertkubiak/wolacz/commit/c9116e2b4169ca7e1a986f24707f6d504e0af091) Thanks [@hubertkubiak](https://github.com/hubertkubiak)! - README: link the live playground and the `ngx-wolacz` Angular pipes.
+
 ## 0.1.1
 
 ### Patch Changes
