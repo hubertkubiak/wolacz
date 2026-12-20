@@ -16,6 +16,7 @@ jobs:
       contents: write # commit versions, push tags, create GitHub releases
       pull-requests: write # open the "Version Packages" PR
       id-token: write # npm trusted publishing (OIDC) + provenance
+      packages: write # mirror the release to GitHub Packages
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -26,9 +27,20 @@ jobs:
       # With pending changesets: opens/updates the "chore: release" PR.
       # After that PR is merged: publishes to npm and creates a GitHub release.
       - uses: changesets/action@v2
+        id: changesets
         with:
           publish-script: npm run release
           pr-title: "chore: release"
           commit-message: "chore: release"
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      # GitHub Packages only accepts scoped names, so the mirror is @hubertkubiak/wolacz.
+      # Build and tests already ran in prepublishOnly before the npm publish above.
+      - name: Mirror to GitHub Packages
+        if: steps.changesets.outputs.published == 'true'
+        run: |
+          npm pkg set name=@hubertkubiak/wolacz
+          echo "//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}" > .npmrc
+          npm publish --registry=https://npm.pkg.github.com --provenance=false --ignore-scripts
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
