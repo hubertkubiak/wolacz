@@ -30,6 +30,8 @@
 - 🧠 **Radzi sobie z nieregularnymi imionami** — _Paweł → Pawle_, _Maciek → Maćku_, _Aleksander → Aleksandrze_, imiona podwójne, zdrobnienia.
 - 🔒 **Zero zależności** — pełne typy, czyste funkcje, wydania podpisane przez npm provenance.
 
+<p align="center"><a href="https://hubertkubiak.github.io/wolacz/"><b>▶️ Wypróbuj na żywo w playgroundzie</b></a></p>
+
 ## 🚀 Szybki start
 
 ```sh

@@ -17,16 +17,17 @@ npm install
 npm test
 ```
 
-| Command                           | What it does                               |
-| --------------------------------- | ------------------------------------------ |
-| `npm test`                        | run the tests once                         |
-| `npm run test:watch`              | run the tests on every change              |
-| `npm run coverage`                | tests + coverage report (100% is required) |
-| `npm run lint` / `npm run format` | check / fix lint and formatting (Biome)    |
-| `npm run typecheck`               | TypeScript type check                      |
-| `npm run build`                   | build `dist/` (ESM + CJS + types)          |
-| `npm run check:package`           | validate the package with publint and attw |
-| `npm run size`                    | check the bundle size limit                |
+| Command                           | What it does                                 |
+| --------------------------------- | -------------------------------------------- |
+| `npm test`                        | run the tests once                           |
+| `npm run test:watch`              | run the tests on every change                |
+| `npm run coverage`                | tests + coverage report (100% is required)   |
+| `npm run lint` / `npm run format` | check / fix lint and formatting (Biome)      |
+| `npm run typecheck`               | TypeScript type check                        |
+| `npm run build`                   | build `dist/` (ESM + CJS + types)            |
+| `npm run check:package`           | validate the package with publint and attw   |
+| `npm run playground`              | run the playground locally (Vite dev server) |
+| `npm run size`                    | check the bundle size limit                  |
 
 ## Fixing or adding a name
 

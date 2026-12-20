@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>wolacz — Polish names in the vocative case · playground</title>
+    <meta
+      name="description"
+      content="Try wolacz live: type a Polish first name and get its vocative form (wołacz) and a ready-made greeting."
+    />
+    <link rel="icon" href="./logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="https://github.com/hubertkubiak/wolacz" aria-label="wolacz on GitHub">
+        <img src="./logo.svg" alt="" width="44" height="44" />
+        <span>wolacz</span>
+      </a>
+      <p class="tagline">Polish first names in the vocative case <span class="accent">(wołacz)</span></p>
+      <nav class="links">
+        <a href="https://www.npmjs.com/package/wolacz">npm</a>
+        <a href="https://github.com/hubertkubiak/wolacz">GitHub</a>
+        <a href="https://github.com/hubertkubiak/wolacz#-api">API docs</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <label class="field">
+        <span class="label">First name <span class="muted">(imię)</span></span>
+        <input id="name" type="text" value="Hubert" autocomplete="off" spellcheck="false" />
+      </label>
+
+      <fieldset class="examples" id="examples"><legend class="sr-only">Examples</legend></fieldset>
+
+      <div class="options">
+        <fieldset class="segmented">
+          <legend class="label">Greeting style</legend>
+          <label><input type="radio" name="style" value="informal" checked /><span>informal</span></label>
+          <label><input type="radio" name="style" value="friendly" /><span>friendly</span></label>
+          <label><input type="radio" name="style" value="formal" /><span>formal</span></label>
+        </fieldset>
+        <fieldset class="segmented">
+          <legend class="label">Gender</legend>
+          <label><input type="radio" name="gender" value="auto" checked /><span>auto</span></label>
+          <label><input type="radio" name="gender" value="male" /><span>male</span></label>
+          <label><input type="radio" name="gender" value="female" /><span>female</span></label>
+        </fieldset>
+      </div>
+
+      <section class="result" aria-live="polite">
+        <p class="greeting" id="greeting"></p>
+        <p class="error" id="error" hidden></p>
+        <dl class="details" id="details">
+          <div><dt>Vocative</dt><dd id="vocative"></dd></div>
+          <div><dt>Gender</dt><dd id="gender"></dd></div>
+          <div><dt>Source</dt><dd id="source"></dd></div>
+          <div><dt>Alternatives</dt><dd id="alternatives"></dd></div>
+        </dl>
+      </section>
+
+      <section class="code">
+        <div class="code-head">
+          <span class="label">Code</span>
+          <button type="button" class="copy" data-copy="snippet">Copy</button>
+        </div>
+        <pre><code id="snippet"></code></pre>
+      </section>
+
+      <p class="report">
+        Wrong form? <a id="report" href="https://github.com/hubertkubiak/wolacz/issues/new?template=wrong-vocative.yml">Report it</a>
+        — it takes 20 seconds.
+      </p>
+    </main>
+
+    <section class="install">
+      <code id="install">npm install wolacz</code>
+      <button type="button" class="copy" data-copy="install">Copy</button>
+    </section>
+
+    <footer class="footer">
+      MIT © Hubert Kubiak-Zwoliński · runs entirely in your browser, nothing is sent anywhere
+    </footer>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
