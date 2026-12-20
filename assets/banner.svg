@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">wolacz</title>
+  <desc id="desc">Cześć, Tomku! — Polish first names in the vocative case. Tomek becomes Tomku, Hubert becomes Hubercie, Kasia becomes Kasiu.</desc>
+  <style>
+    .slot { opacity: 0; animation: cycle 9s infinite; }
+    .slot2 { animation-delay: 3s; }
+    .slot3 { animation-delay: 6s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(10px); }
+      5%, 28% { opacity: 1; transform: translateY(0); }
+      33%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .slot { animation: none; }
+      .slot1 { opacity: 1; }
+    }
+  </style>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <g transform="translate(568 28)">
+    <clipPath id="bubble"><path d="M16 6H48A12 12 0 0 1 60 18V34A12 12 0 0 1 48 46H30L18 58V46H16A12 12 0 0 1 4 34V18A12 12 0 0 1 16 6Z"/></clipPath>
+    <g clip-path="url(#bubble)">
+      <rect x="0" y="0" width="64" height="26" fill="#ffffff"/>
+      <rect x="0" y="26" width="64" height="38" fill="#d4213d"/>
+    </g>
+    <path d="M16 6H48A12 12 0 0 1 60 18V34A12 12 0 0 1 48 46H30L18 58V46H16A12 12 0 0 1 4 34V18A12 12 0 0 1 16 6Z" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+  </g>
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <text x="600" y="168" text-anchor="middle" font-size="84" font-weight="800" fill="#1f2328" letter-spacing="-2">wolacz</text>
+    <text x="600" y="214" text-anchor="middle" font-size="26" fill="#656d76">Polish first names in the vocative case <tspan fill="#d4213d">(wołacz)</tspan></text>
+    <g font-size="40">
+    <g class="slot slot1">
+      <text x="565" y="300" text-anchor="end" fill="#656d76">Tomek</text>
+      <text x="600" y="298" text-anchor="middle" fill="#656d76">→</text>
+      <text x="635" y="300" fill="#1f2328">Cześć, <tspan fill="#d4213d" font-weight="700">Tomku</tspan>!</text>
+    </g>
+    <g class="slot slot2">
+      <text x="565" y="300" text-anchor="end" fill="#656d76">Hubert</text>
+      <text x="600" y="298" text-anchor="middle" fill="#656d76">→</text>
+      <text x="635" y="300" fill="#1f2328">Cześć, <tspan fill="#d4213d" font-weight="700">Hubercie</tspan>!</text>
+    </g>
+    <g class="slot slot3">
+      <text x="565" y="300" text-anchor="end" fill="#656d76">Kasia</text>
+      <text x="600" y="298" text-anchor="middle" fill="#656d76">→</text>
+      <text x="635" y="300" fill="#1f2328">Cześć, <tspan fill="#d4213d" font-weight="700">Kasiu</tspan>!</text>
+    </g>
+    </g>
+  </g>
+</svg>

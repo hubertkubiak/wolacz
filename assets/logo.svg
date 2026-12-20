@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="128" height="128" role="img" aria-label="wolacz logo">
+  <g transform="translate(0 2)">
+    <clipPath id="logo-bubble"><path d="M16 6H48A12 12 0 0 1 60 18V34A12 12 0 0 1 48 46H30L18 58V46H16A12 12 0 0 1 4 34V18A12 12 0 0 1 16 6Z"/></clipPath>
+    <g clip-path="url(#logo-bubble)">
+      <rect x="0" y="0" width="64" height="26" fill="#ffffff"/>
+      <rect x="0" y="26" width="64" height="38" fill="#d4213d"/>
+    </g>
+    <path d="M16 6H48A12 12 0 0 1 60 18V34A12 12 0 0 1 48 46H30L18 58V46H16A12 12 0 0 1 4 34V18A12 12 0 0 1 16 6Z" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+  </g>
+</svg>
