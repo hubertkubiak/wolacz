@@ -60,12 +60,14 @@
     "coverage": "vitest run --coverage",
     "lint": "biome check .",
     "format": "biome check --write .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p playground",
     "check:package": "publint && attw --pack .",
     "size": "size-limit",
     "prepublishOnly": "npm run build && npm test",
     "changeset": "changeset",
-    "release": "changeset publish"
+    "release": "changeset publish",
+    "playground": "vite --config playground/vite.config.ts",
+    "playground:build": "vite build --config playground/vite.config.ts"
   },
   "size-limit": [
     {
